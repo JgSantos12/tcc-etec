@@ -1,0 +1,7 @@
+Usuário1:
+usuario1@gmail.com
+12345678
+
+Administrador:
+admin@gmail.com
+12345678

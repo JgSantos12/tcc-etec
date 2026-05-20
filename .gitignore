@@ -1,0 +1,3 @@
+informacoes.txt
+uploads/*
+!uploads/.gitkeep
